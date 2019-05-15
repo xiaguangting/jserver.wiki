@@ -4,24 +4,24 @@
 
 ### 请求接口
 
-* 请求方式：get
+> 请求方式：get
 
-* 请求路径：
+> 请求路径：
 <pre>
 /crack/
 </pre>
 
-* 请求参数：
-** url:[ %{color:red} 必填% ] 视频播放页链接
+> 请求参数：
+>> url:[ %{color:red} 必填% ] 视频播放页链接
 
-* 备注：
-** 支持站点
-*** 爱奇艺WEB端
-*** 优酷WEB端
+> 备注：
+>> 支持站点
+>>> 爱奇艺WEB端
+>>> 优酷WEB端
 
 ### 返回格式
 
-* 获取成功
+> 获取成功
 <pre><code class="JavaScript">
 {
     "msg": "succeed",
@@ -39,7 +39,7 @@
 }
 </code></pre>
 
-* 获取失败
+> 获取失败
 <pre><code class="JavaScript">
 {
     "code": 400,
